@@ -16,6 +16,17 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Precision Home Services (`artifacts/precision-home`)
+- **Type**: React + Vite (frontend-only, no backend)
+- **Preview path**: `/`
+- **Description**: One-page landing page for Precision Home Services, a home services small business in Lake Charles, LA. Faithful recreation of a provided HTML reference.
+- **Sections**: Navbar, Hero, Services (6 cards), About, Gallery (5 images), Testimonials (3 reviews), CTA, Contact (form), Footer
+- **Features**: Scroll-reveal animations (IntersectionObserver), fixed navbar with scroll effect, mobile hamburger menu, responsive breakpoints (968px, 768px, 480px)
+- **Fonts**: Montserrat, Open Sans, Barlow Condensed (Google Fonts)
+- **CSS**: Custom CSS vars design tokens in `src/index.css` (no Tailwind), matches reference colors exactly
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
