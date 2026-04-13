@@ -564,7 +564,7 @@ export default function App() {
               <div className="gallery-caption"><span>Hardwood Flooring</span></div>
             </div>
             <div className="gallery-item">
-              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Roofing work" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500&q=80" alt="Roofing work" loading="lazy" />
               <div className="gallery-overlay" />
               <div className="gallery-caption"><span>Roof Replacement</span></div>
             </div>
