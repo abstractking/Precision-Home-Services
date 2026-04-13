@@ -544,7 +544,7 @@ export default function App() {
           </div>
           <div className="gallery-grid reveal" style={{ transitionDelay: "0.15s" }}>
             <div className="gallery-item">
-              <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80" alt="Kitchen renovation" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=900&q=80" alt="Kitchen renovation" loading="lazy" />
               <div className="gallery-overlay" />
               <div className="gallery-caption"><span>Kitchen Renovation · Westlake</span></div>
             </div>
@@ -564,7 +564,7 @@ export default function App() {
               <div className="gallery-caption"><span>Hardwood Flooring</span></div>
             </div>
             <div className="gallery-item">
-              <img src="https://images.unsplash.com/photo-1632823471565-1ecdf5c6da11?w=500&q=80" alt="Roofing work" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Roofing work" loading="lazy" />
               <div className="gallery-overlay" />
               <div className="gallery-caption"><span>Roof Replacement</span></div>
             </div>
